@@ -1,0 +1,39 @@
+.superior{
+    /*colocar cor comum*/
+    background-color: black;
+
+    /*colocando foto no menu superior*/
+    background-image: url(https://starwalk.space/gallery/images/what-is-space/1140x641.jpg);
+    background-size: cover;
+    background-position: center;
+
+    /*colocando degradê no menu supeior*/
+    background-image: -moz-linear-gradient(to left, black, blue);
+}
+.menu{
+    background-color: rgb(3, 54, 93);
+    color: white;
+    height: 100vh; /*altura da pagina*/
+}
+
+.menu li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+.menu li a{
+    color: white;
+    text-decoration: none; /*tira decoração*/
+}
+/* quando passar o mouse */
+.menu li a:hover{
+    color: cornflowerblue;
+}
+
+/*ma resolução do celular*/
+@media(max-width: 768px){
+    /*display none irá fazer o menu lateral sumir*/
+    .menu{
+        display: none;
+
+    }
+}

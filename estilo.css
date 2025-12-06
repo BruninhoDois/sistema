@@ -1,0 +1,30 @@
+body{
+    display: flex;
+    /*centralizar esquerda direita*/
+    justify-content: center;
+    /*centralizar acima abaixo*/
+    align-items: center;
+    /*definir altura da tela inteira*/
+    height: 100vh;
+}
+
+.painel{
+    width: 300px;
+    height: 300px;
+    box-shadow: 2px 2px 10px;
+    border-radius: 10px;
+    padding: 8px;
+    z-index: 2; /*traz painel para frente*/
+    background-color: rgba(255,255,255,0.161);
+    color: rgb(255,255,255); /*cor da letra*/
+
+}
+.cabecalho{
+    font-size: 30px;
+    text-align: center;
+    text-shadow: 2px 2px 10px black;
+
+}
+input{
+    background-color: white;
+}
